@@ -674,6 +674,61 @@
   }
   .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   @media (max-width:560px){ .compare th,.compare td{padding:9px 8px;font-size:.86rem} .compare tbody th{width:22%} }
+
+  /* ---------- 免費資源導覽頁 ---------- */
+  .free-hero{margin-top:26px;border-radius:28px;border:1px solid var(--line);overflow:hidden;background:linear-gradient(140deg,var(--pink-soft),var(--lav-soft) 52%,var(--sky-soft));box-shadow:var(--shadow);padding:32px 34px}
+  .free-hero h1{margin:10px 0 10px;font-size:clamp(1.75rem,4.6vw,2.6rem);font-weight:900;line-height:1.3}
+  .free-hero p{margin:0 0 12px;color:var(--muted);max-width:780px}
+  .free-hero p b,.free-hero p strong{color:var(--ink)}
+  .free-hero .checked{display:inline-flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  @media (max-width:680px){ .free-hero{padding:24px 20px} }
+  .res-card .res-head{padding:20px 18px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .res-card .res-head .site-name{font-size:1.28rem;font-weight:900;line-height:1.3;overflow-wrap:anywhere}
+  .res-card .res-head .site-sub{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-top:2px}
+  .res-head.tone-pink{background:linear-gradient(140deg,var(--pink-soft),var(--surface) 85%)}
+  .res-head.tone-sky{background:linear-gradient(140deg,var(--sky-soft),var(--surface) 85%)}
+  .res-head.tone-lav{background:linear-gradient(140deg,var(--lav-soft),var(--surface) 85%)}
+  .res-head.tone-mint{background:linear-gradient(140deg,var(--mint-soft),var(--surface) 85%)}
+  .res-label{font-size:.78rem;font-weight:900;color:var(--violet);letter-spacing:.02em;margin:0}
+  .res-card .desc{font-size:.93rem}
+  .res-card .desc b{color:var(--ink)}
+  .kw-row{display:flex;gap:6px;flex-wrap:wrap}
+  .kw{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.8rem;font-weight:700;background:var(--surface2);border:1px dashed var(--lav);border-radius:8px;padding:3px 9px;color:var(--violet);overflow-wrap:anywhere}
+  .res-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:4px}
+  .res-actions .btn{flex:1 1 140px;padding:10px 14px;font-size:.94rem}
+  .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+  @media (max-width:760px){ .split{grid-template-columns:minmax(0,1fr)} }
+  .split-card{border-radius:var(--radius);border:1px solid var(--line);padding:24px;box-shadow:var(--shadow);background:linear-gradient(155deg,var(--mint-soft),var(--surface) 72%)}
+  .split-card.no{background:linear-gradient(155deg,var(--pink-soft),var(--surface) 72%)}
+  .split-card h3{margin:8px 0 8px;font-size:1.18rem;font-weight:900}
+  .split-card p{margin:0 0 10px;color:var(--muted)}
+  .split-card p b{color:var(--ink)}
+  .split-card ul{margin:0;padding:0;list-style:none;color:var(--muted)}
+  .split-card li{padding:4px 0 4px 1.4em;position:relative}
+  .split-card li::before{content:"✓";position:absolute;left:0;color:var(--mint);font-weight:900}
+  .split-card.no li::before{content:"✕";color:var(--pink-deep)}
+  .kw-table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .kw-table caption{text-align:left;font-weight:900;font-size:1.1rem;padding:0 0 12px}
+  .kw-table th,.kw-table td{padding:11px 14px;text-align:left;vertical-align:top;border-top:1px solid var(--line);word-break:break-word}
+  .kw-table thead th{border-top:0;background:linear-gradient(90deg,var(--pink-soft),var(--lav-soft),var(--sky-soft))}
+  .kw-table tbody th{font-weight:900;width:34%}
+  .kw-table td{color:var(--muted)}
+  .kw-table td code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:700;color:var(--violet);overflow-wrap:anywhere}
+  @media (max-width:560px){ .kw-table th,.kw-table td{padding:10px;font-size:.9rem} }
+  .font-sample{border-radius:16px;border:1px solid var(--line);padding:18px 16px 12px;text-align:center;background:linear-gradient(145deg,var(--surface2),var(--sky-soft))}
+  .font-sample .sample-text{display:block;font-size:1.55rem;font-weight:900;line-height:1.45;overflow-wrap:anywhere}
+  .font-sample .sample-note{display:block;margin-top:8px;font-size:.74rem;font-weight:700;color:var(--muted)}
+  .font-sample.serif .sample-text{font-family:"Noto Serif TC","Songti TC","PMingLiU",serif}
+  .font-sample.kai .sample-text{font-family:"Kaiti TC","DFKai-SB","BiauKai",serif;font-weight:700}
+  .font-sample.round .sample-text{letter-spacing:.04em}
+  .free-cta{margin-top:52px;border-radius:28px;border:1px solid var(--line);overflow:hidden;background:linear-gradient(145deg,var(--sky-soft),var(--lav-soft) 48%,var(--pink-soft));box-shadow:var(--shadow);padding:32px 34px}
+  .free-cta h2{margin:10px 0 10px;font-size:clamp(1.45rem,3.6vw,2rem);font-weight:900;line-height:1.35}
+  .free-cta p{margin:0 0 14px;color:var(--muted);max-width:760px}
+  .free-cta p b{color:var(--ink)}
+  .free-cta ul{margin:0 0 20px;padding:0;list-style:none;font-weight:700;display:flex;flex-wrap:wrap;gap:8px 22px}
+  .free-cta ul li{padding-left:1.4em;position:relative}
+  .free-cta ul li::before{content:"✓";position:absolute;left:0;color:var(--mint);font-weight:900}
+  @media (max-width:680px){ .free-cta{padding:24px 20px} }
 </style>
 </head>
 <body>
@@ -688,6 +743,7 @@
       <button type="button" data-nav="home">首頁</button>
       <button type="button" data-nav="music">音樂</button>
       <button type="button" data-nav="gallery">圖庫</button>
+      <button type="button" data-nav="free-resources">免費資源</button>
       <button type="button" data-nav="license">授權條款</button>
       <button type="button" data-nav="faq">常見問題</button>
       <button type="button" data-nav="about">關於</button>
@@ -700,6 +756,7 @@
     <button type="button" data-nav="home">首頁</button>
     <button type="button" data-nav="music">音樂</button>
     <button type="button" data-nav="gallery">圖庫</button>
+    <button type="button" data-nav="free-resources">免費資源</button>
     <button type="button" data-nav="license">授權條款</button>
     <button type="button" data-nav="faq">常見問題</button>
     <button type="button" data-nav="about">關於</button>
@@ -1187,7 +1244,8 @@
             <p>我方退貨政策（定案 C）如下（本頁仍為公開摘要／範例架構，非已定案正式法律條款全文）：</p>
             <ul>
               <li>數位商品於付款交付後，或下載連結開啟後，不接受退貨退款。</li>
-              <li>檔案瑕疵、損壞或無法開啟屬例外：先補檔或修正；無法處理才退款。</li>
+              <li>尚未交付、且下載連結尚未開啟者，可取消並全額退款。</li>
+              <li>檔案瑕疵、損壞或無法開啟屬例外：須於 7 天內聯絡我們，先補檔或修正；無法處理才退款。</li>
               <li>退款後授權失效，買家須刪除檔案並停止使用。</li>
               <li>法定消費者權利不受影響（例如部分地區法定撤回權與平台規則）。</li>
             </ul>
@@ -1427,7 +1485,9 @@
             <div class="faq-body">
               <p><strong>數位商品於付款交付後，或下載連結開啟後，不接受退貨退款，瑕疵例外。</strong>與<button type="button" class="inline-link" data-nav="license">授權條款頁</button>的退貨一節（定案政策 C）一致，重點如下：</p>
               <ul>
-                <li>檔案瑕疵、損壞或無法開啟屬例外：先補檔或修正；無法處理才退款。</li>
+                <li>數位商品於付款交付後，或下載連結開啟後，不接受退貨退款。</li>
+                <li>尚未交付、且下載連結尚未開啟者，可取消並全額退款。</li>
+                <li>檔案瑕疵、損壞或無法開啟屬例外：須於 7 天內聯絡我們，先補檔或修正；無法處理才退款。</li>
                 <li>退款後授權失效，買家須刪除檔案並停止使用。</li>
                 <li>法定消費者權利不受影響（例如部分地區法定撤回權與平台規則）。</li>
               </ul>
@@ -1454,6 +1514,383 @@
       </section>
     </div>
   </div>
+  <!-- ================= 免費資源導覽 ================= -->
+  <div id="view-free-resources" hidden>
+    <div class="wrap">
+      <section class="free-hero" aria-label="免費商用素材資源導覽">
+        <span class="badge lav">免費資源導覽 · 中文說明</span>
+        <h1>免費商用素材資源：免費商用圖庫推薦與免費商用字體</h1>
+        <p>這一頁是<strong>免費資源導覽</strong>，不是椏法工作室自己的圖庫：我們只用中文介紹每個網站適合找什麼、授權要注意什麼，並<strong>連到原站讓你自行下載</strong>。本站不下載別人的圖來販售、不免費散布別人的原檔，也不把別人的圖彙整成自家圖庫；頁面上也<strong>不放任何第三方圖片</strong>，每站一張純色資訊卡，點「前往原站」開新分頁到官方網站。</p>
+        <p>先講最重要的三句話：<b>免費不等於沒規則</b>；多數網站可以商用、不用標作者，但<b>未加工的原檔不能拿去賣、不能彙整成競爭圖庫</b>；畫面裡有真人、品牌或商標時，授權通常不包含那些權利，要自己再確認。</p>
+        <div class="checked">
+          <span class="badge mint">授權核對日期：2026-12-27</span>
+          <span class="badge sky">授權可能調整，下載前請再看原站條款</span>
+          <span class="badge cat">本頁不提供免費包下載</span>
+        </div>
+      </section>
+
+      <section class="block" aria-label="三大家差異與英文關鍵字搜法">
+        <div class="sec-head">
+          <div><h2>先看懂三大家，再用英文關鍵字找圖</h2><p>Pexels、Pixabay、Unsplash 是最常被推薦的免費商用圖庫，三家的強項不太一樣；找「日系背景免費圖」或「認知圖卡素材免費來源」這類題材時，用英文關鍵字通常比中文找到更多、更準。</p></div>
+        </div>
+        <div class="trust-strip" aria-label="三大家差異">
+          <div class="trust-item"><b>Pexels：照片＋影片一起找</b>生活感照片和免費影片都在同一站，社群貼文、短影音封面、簡報配圖都好用；授權規則單純，可商用、不用標作者。</div>
+          <div class="trust-item"><b>Pixabay：插畫、向量圖最多</b>除了照片，還有插畫、向量圖、音樂與音效；做圖卡、教材、貼圖風素材時，插畫類通常比另外兩家好找。</div>
+          <div class="trust-item"><b>Unsplash：質感偏雜誌風</b>照片水準整齊、留白多，適合網站主視覺與品牌貼文；注意站內另有付費的 Unsplash+ 內容，下載前確認選的是免費授權的圖。</div>
+        </div>
+        <table class="kw-table" style="margin-top:22px">
+          <caption>英文關鍵字搜法範例（直接複製到原站搜尋框）</caption>
+          <thead><tr><th scope="col">想找的東西</th><th scope="col">英文關鍵字範例</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">日系背景免費圖（排字底圖）</th><td><code>japanese background</code>、<code>japanese pattern texture</code>、<code>minimal japanese wallpaper</code></td></tr>
+            <tr><th scope="row">櫻花／春日質感底圖</th><td><code>cherry blossom texture</code>、<code>sakura background</code>、<code>pink floral background</code></td></tr>
+            <tr><th scope="row">認知圖卡素材免費來源（兒童學習圖）</th><td><code>flashcards for kids</code>、<code>cute animal illustration</code>、<code>kids learning illustration</code></td></tr>
+            <tr><th scope="row">水彩邊框／手帳裝飾</th><td><code>watercolor frame</code>、<code>watercolor border</code>、<code>cute sticker illustration</code></td></tr>
+            <tr><th scope="row">節慶背景</th><td><code>christmas background</code>、<code>new year background</code>、<code>festival lantern background</code></td></tr>
+          </tbody>
+        </table>
+        <p class="compare-note">小技巧：關鍵字後面加 <code>background</code>、<code>texture</code>、<code>illustration</code>，結果會從「一張照片」變成「好排版的底圖或插畫」；想要留白多一點，再加 <code>minimal</code> 或 <code>copy space</code>。</p>
+      </section>
+
+      <section class="block" aria-label="九個免費圖庫網站">
+        <div class="sec-head">
+          <div><h2>9 個免費圖庫網站，一站一卡</h2><p>每張卡寫清楚適合用途、授權重點與英文搜尋關鍵字範例；授權摘要核對於 2026-12-27，正式使用前請以原站最新條款為準。</p></div>
+        </div>
+        <div class="grid">
+
+          <article class="card res-card">
+            <div class="res-head tone-pink"><div><span class="site-name latin">Pexels</span><span class="site-sub">照片＋免費影片</span></div><span class="badge cat">三大家</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">社群貼文、短影音封面與配樂畫面、簡報與網站配圖；照片和影片同站搜尋，找生活感畫面很快。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc"><b>可商用、不用標作者</b>，可裁切加工；<b>禁止未加工販售原檔、禁止彙整成競爭圖庫</b>。畫面中的人物、品牌、商標權利不在授權內，商用前自行確認。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">japanese background</span><span class="kw">cherry blossom texture</span><span class="kw">cute cafe interior</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://www.pexels.com/" target="_blank" rel="noopener noreferrer">前往原站 Pexels ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-sky"><div><span class="site-name latin">Pixabay</span><span class="site-sub">照片・插畫・向量圖・音樂</span></div><span class="badge cat">三大家</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">插畫與向量圖是強項，做認知圖卡、教材、手帳裝飾、貼圖風素材時特別好找；也有音樂與音效可逛。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc"><b>可商用、不用標作者</b>，可加工改作；<b>禁止未加工販售或散布原檔、禁止彙整成競爭圖庫</b>。含可辨識商標、品牌、真人的內容，商用前自行確認。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">flashcards for kids</span><span class="kw">cute animal illustration</span><span class="kw">watercolor frame</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://pixabay.com/" target="_blank" rel="noopener noreferrer">前往原站 Pixabay ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-lav"><div><span class="site-name latin">Unsplash</span><span class="site-sub">高質感照片</span></div><span class="badge cat">三大家</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">網站主視覺、品牌貼文、部落格封面；照片留白多、色調整齊，排版起來很有雜誌感。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">免費授權圖<b>可商用、不用標作者</b>；<b>禁止未加工販售原檔、禁止彙整成競爭圖庫</b>。站內付費的 Unsplash+ 內容不在免費授權內，下載前看清楚；人物、品牌、商標自行確認。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">japanese minimal background</span><span class="kw">sakura background</span><span class="kw">pastel texture</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">前往原站 Unsplash ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-mint"><div><span class="site-name latin">StockSnap</span><span class="site-sub">CC0 照片庫</span></div><span class="badge mint">CC0 · 限制最少</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">想要授權最單純的照片時先來這裡：風景、生活、辦公、食物等日常題材，適合網站與簡報配圖。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">全站 <b>CC0</b>，是這 9 站裡<b>限制最少</b>的：可商用、不用標作者、可修改，也可蒐集整理（見下方白話區別）。仍不要暗示畫面人物或品牌為你的產品背書。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">japan street</span><span class="kw">cherry blossom</span><span class="kw">pastel background</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://stocksnap.io/" target="_blank" rel="noopener noreferrer">前往原站 StockSnap ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-sky"><div><span class="site-name latin">Burst</span><span class="site-sub">by Shopify · 電商風照片</span></div><span class="badge sky">電商適用</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">Shopify 提供的免費圖庫，題材偏電商與小商家：商品情境、工作桌、店面、生活用品，賣場與廣告圖很好用。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc"><b>可商用、不用標作者</b>，可加工使用；<b>禁止販售原檔、禁止彙整成競爭圖庫、禁止冒稱自己是作者</b>（官方授權頁：shopify.com/stock-photos/licenses）。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">small business desk</span><span class="kw">product background</span><span class="kw">cute stationery</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://www.shopify.com/stock-photos" target="_blank" rel="noopener noreferrer">前往原站 Burst ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-pink"><div><span class="site-name latin">Kaboompics</span><span class="site-sub">生活風照片＋配色盤</span></div><span class="badge sky">逐張看標籤</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">居家、咖啡、文具、生活小物等柔和風格照片，每張附配色盤，適合社群版面與品牌視覺找靈感兼找圖。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc"><b>Standard 授權可商用、不用標作者</b>；標示 <b>Editorial Use Only 的照片不可商用</b>，下載前先看標籤。<b>禁止販售未加工原檔、禁止做成競爭平台、禁止拿去 AI 訓練</b>（官方：kaboompics.com/page/license-and-faq）。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">pink desk background</span><span class="kw">notebook flat lay</span><span class="kw">pastel workspace</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://kaboompics.com/" target="_blank" rel="noopener noreferrer">前往原站 Kaboompics ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-lav"><div><span class="site-name latin">Openverse／Wikimedia Commons</span><span class="site-sub">開放授權搜尋＋維基媒體庫</span></div><span class="badge demo">逐張確認授權</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">找特殊題材、地標、歷史照片、圖解與教材素材；Openverse 是跨站搜尋引擎，Wikimedia Commons 是維基百科背後的媒體庫。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc"><b>每一張授權都不同，必須逐張確認</b>：CC BY 要標作者（並附授權連結），CC BY-SA 改作後要以相同授權分享，<b>標 NC 的不可商用</b>，標 ND 的不可改作。先用篩選器勾「可商用」，再點進原頁核對。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">taiwan night market</span><span class="kw">flashcards animals</span><span class="kw">japanese pattern</span></div>
+              <div class="res-actions">
+                <a class="btn primary" href="https://openverse.org/" target="_blank" rel="noopener noreferrer">前往 Openverse ↗</a>
+                <a class="btn ghost" href="https://commons.wikimedia.org/" target="_blank" rel="noopener noreferrer">前往 Wikimedia Commons ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-mint"><div><span class="site-name latin">StockCake</span><span class="site-sub">AI 生成圖庫</span></div><span class="badge mint">AI 圖 · CC0</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">AI 生成的照片風與插畫風圖片，題材包山包海，適合社群配圖、簡報與部落格封面快速找圖。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">AI 圖以 <b>CC0</b> 釋出，<b>可商用、不用標來源</b>；但<b>免費版解析度有限，高清 HD 版需付費</b>，且<b>禁止大量彙整成競爭服務</b>——小型專案蒐集使用可以，不要整站搬走做成另一個圖庫。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">japanese garden background</span><span class="kw">cute cat illustration</span><span class="kw">pastel sky texture</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://stockcake.com/" target="_blank" rel="noopener noreferrer">前往原站 StockCake ↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="res-head tone-sky"><div><span class="site-name latin">Venust Backgrounds</span><span class="site-sub">AI 背景圖庫</span></div><span class="badge mint">AI 背景 · CC0 1.0</span></div>
+            <div class="body">
+              <p class="res-label">適合用途</p>
+              <p class="desc">專門做網站與簡報用的 AI 背景圖，漸層、質感、氛圍底圖很多，拿來當排字底圖或主視覺背景很方便。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">官方明寫 <b>CC0 1.0</b>：<b>可商用、免標作者</b>（官方說明：studio.venust.ai/about）；但商標、品牌標誌等第三方權利不包含在 CC0 內，畫面若出現品牌元素仍要避開。</p>
+              <p class="res-label">英文關鍵字範例</p>
+              <div class="kw-row"><span class="kw">pastel gradient background</span><span class="kw">dreamy sky background</span><span class="kw">soft texture background</span></div>
+              <div class="res-actions"><a class="btn primary" href="https://studio.venust.ai/about" target="_blank" rel="noopener noreferrer">前往原站 Venust Backgrounds ↗</a></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="block" aria-label="CC0 與三大家的白話區別">
+        <div class="sec-head">
+          <div><h2>白話區別：哪些圖可以整理成免費包，哪些只能連出去？</h2><p>這是免費資源最容易踩雷的地方，一次講清楚。</p></div>
+        </div>
+        <div class="split">
+          <div class="split-card">
+            <span class="badge mint">CC0：可以蒐集整理</span>
+            <h3>CC0 圖可以整理成免費包發布下載</h3>
+            <p>像 <b>StockSnap、Venust Backgrounds</b> 這類 CC0 來源，圖片已放棄著作權主張，原則上可以蒐集、整理成免費包再發布下載，不用標作者。<b>StockCake 也是 CC0，但條款禁止大量彙整成競爭服務</b>，所以只適合小型專案蒐集使用，不要整站搬運。</p>
+            <ul>
+              <li>可以商用、可以修改、不用標作者</li>
+              <li>可以整理成免費包（StockCake 以小型專案蒐集為限）</li>
+              <li>商標、真人肖像等第三方權利仍不包含在 CC0 內</li>
+            </ul>
+          </div>
+          <div class="split-card no">
+            <span class="badge cat">三大家：只能導覽連出</span>
+            <h3>Pexels／Pixabay／Unsplash 只能連到原站下載</h3>
+            <p>三大家是「給你用」不是「給你轉發」：<b>只能像本頁這樣導覽、連到原站讓大家自行下載，禁止把原檔再散布</b>——不論免費散布、整理成免費包，還是彙整成自己的圖庫，都不行。Burst、Kaboompics 的規則也一樣，不要彙整再散布。</p>
+            <ul>
+              <li>可以商用在你的作品裡、不用標作者</li>
+              <li>禁止未加工販售原檔</li>
+              <li>禁止免費散布原檔、禁止彙整成競爭圖庫</li>
+            </ul>
+          </div>
+        </div>
+        <div class="stock-note"><b>我們整理免費包的原則（本頁不實際發布免費包下載）：</b>以自家 Adobe Firefly 生成素材為主，CC0 來源只作補充並標明來源；每一張都留存來源網址、授權種類與抓取日期，方便日後查核。等免費包正式準備好，會再另外公布，不會在這頁偷偷放下載。</div>
+      </section>
+
+      <section class="block" aria-label="免費商用字體">
+        <div class="sec-head">
+          <div><h2>免費商用字體：繁體中文也很好找</h2><p>以下都是可免費商用的繁體中文字體（多為 OFL 授權），本站只連到官方下載頁、不散布字型檔。找「注音字體免費下載」的話，jf open 粉圓本身含注音符號，Google Fonts 上也有自帶注音的版本（例如 Bpmf Iansui，注音芫荽），教學圖卡很好用。</p></div>
+        </div>
+        <div class="grid">
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample round"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>jf open 粉圓</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">圓潤可愛的圓體，含注音符號與台客語用字；適合親子、教學、社群圖與品牌標題。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">SIL OFL 1.1：可商用、可嵌入、可再散布（須附版權聲明與授權檔），<b>禁止把字型檔單獨販售</b>。</p>
+              <div class="res-actions"><a class="btn primary" href="https://justfont.com/huninn/" target="_blank" rel="noopener noreferrer">官方下載（justfont）↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">本站已載入 Noto Sans TC，此為實際顯示</span></div>
+              <h3>思源黑體／Noto Sans TC</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">最穩妥的黑體，字重齊全；網站、簡報、內文、標題一套搞定，缺字最少。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">SIL OFL 1.1：可商用、可嵌入網頁與文件、可再散布（須附版權聲明與授權檔），<b>禁止字型檔單獨販售</b>。</p>
+              <div class="res-actions"><a class="btn primary" href="https://fonts.google.com/specimen/Noto+Sans+TC" target="_blank" rel="noopener noreferrer">官方下載（Google Fonts）↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample serif"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>思源宋體／源樣明體</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">明體（宋體）帶來書卷氣，適合長文、書籍、文藝風標題；源樣明體是思源宋體的改作，字形更貼近傳統印刷。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">兩者皆 SIL OFL 1.1：可商用、可嵌入、可再散布（須附版權聲明與授權檔），<b>禁止字型檔單獨販售</b>。</p>
+              <div class="res-actions">
+                <a class="btn primary" href="https://fonts.google.com/specimen/Noto+Serif+TC" target="_blank" rel="noopener noreferrer">思源宋體官方下載 ↗</a>
+                <a class="btn ghost" href="https://github.com/ButTaiwan/genyo-font" target="_blank" rel="noopener noreferrer">源樣明體官方下載 ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>台北黑體</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">翰字鑄造以思源黑體改作，筆畫俐落、偏印刷風；適合海報、簡報標題與字幕。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">SIL OFL 1.1：可商用、可嵌入、可再散布（須附版權聲明與授權檔），<b>禁止字型檔單獨販售</b>。</p>
+              <div class="res-actions"><a class="btn primary" href="https://sites.google.com/view/jtfoundry/zh-tw/downloads" target="_blank" rel="noopener noreferrer">官方下載（翰字鑄造）↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample round"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>源泉圓體</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">思源黑體的圓角版，字重齊全又親切；適合親子、童趣、生活化設計與圖卡標題。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">SIL OFL 1.1：可商用、可嵌入、可再散布（須附版權聲明與授權檔），<b>禁止字型檔單獨販售</b>。</p>
+              <div class="res-actions"><a class="btn primary" href="https://github.com/ButTaiwan/gensen-font" target="_blank" rel="noopener noreferrer">官方下載（GitHub）↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample kai"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>霞鶩文楷 TC</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">介於楷書與手寫之間，讀起來溫柔舒服；適合引言、閱讀型內文與有溫度的標題。繁體中文請選 TC 版。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">SIL OFL 1.1：可商用、可嵌入、可再散布（須附版權聲明與授權檔），<b>禁止字型檔單獨販售</b>；字形偏傳承寫法，正式文件先確認。</p>
+              <div class="res-actions"><a class="btn primary" href="https://github.com/lxgw/LxgwWenkaiTC" target="_blank" rel="noopener noreferrer">官方下載（GitHub）↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample kai"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>芫荽（Iansui）</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">端正中帶日系輕柔的手寫楷體，採台灣教育標準字形；適合教學、親子與日系風格設計。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">SIL OFL 1.1：可商用、可嵌入、可再散布（須附版權聲明與授權檔），<b>禁止字型檔單獨販售</b>。</p>
+              <div class="res-actions"><a class="btn primary" href="https://github.com/ButTaiwan/iansui" target="_blank" rel="noopener noreferrer">官方下載（GitHub）↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample serif"><span class="sample-text">春日花開・學習快樂</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>全字庫正宋體／正楷體</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">數位發展部 CNS11643 全字庫提供，收字量大、字形依國家標準；適合教材、正式文件與需要標準宋體／楷體的場合。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc"><b>政府資料開放授權條款第 1 版或 SIL OFL 1.1 二擇一</b>，與其他 OFL 字體分開標明：選政府授權時公開使用<b>須標示來源</b>（數位發展部，CNS11643 中文標準交換碼全字庫網站）；選 OFL 則依 OFL 規則（附版權聲明與授權檔、禁止字型檔單獨販售）。</p>
+              <div class="res-actions"><a class="btn primary" href="https://www.cns11643.gov.tw/" target="_blank" rel="noopener noreferrer">官方下載（全字庫）↗</a></div>
+            </div>
+          </article>
+
+          <article class="card res-card">
+            <div class="body">
+              <div class="font-sample"><span class="sample-text latin">Aa 春日花開 123</span><span class="sample-note">範例字示意（未載入該字型，非實際預覽）</span></div>
+              <h3>Google Fonts</h3>
+              <p class="res-label">適合用途</p>
+              <p class="desc">免費商用字體的總入口：繁體中文有 Noto Sans TC、Noto Serif TC、粉圓（Huninn）、霞鶩文楷 TC、芫荽（Iansui）與注音版本，英文字體更是上千款；做網站可直接載入網頁字型。</p>
+              <p class="res-label">授權重點</p>
+              <p class="desc">站上字體多為 SIL OFL 1.1 或 Apache 2.0，<b>每款授權以該字體頁面標示為準</b>；OFL 可商用嵌入與再散布（須附版權聲明與授權檔），<b>禁止字型檔單獨販售</b>。</p>
+              <div class="res-actions"><a class="btn primary" href="https://fonts.google.com/" target="_blank" rel="noopener noreferrer">前往 Google Fonts ↗</a></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="notice amber" style="margin-top:20px"><p>避開系統字體地雷：微軟正黑體、標楷體、蘋方（PingFang）是作業系統授權字體，<b>不可散布字型檔，也不要拿來當網頁字體嵌入</b>；要商用、要嵌入、要分享給別人，請改用上面這些 OFL 字體。</p></div>
+      </section>
+
+      <section class="faq-group" aria-label="免費資源常見問題">
+        <h2>免費資源常見問題</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span class="q" aria-hidden="true">Q</span>免費圖真的可以商用嗎？<span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="faq-body">
+              <p>本頁介紹的 9 站，原則上都可以商用：Pexels、Pixabay、Unsplash、Burst、Kaboompics（Standard）可商用且不用標作者；StockSnap、StockCake、Venust Backgrounds 是 CC0；Openverse／Wikimedia Commons 要逐張確認，標 NC 的不可商用。</p>
+              <p>但「可商用」不包含畫面裡的商標、品牌與真人肖像權利，Kaboompics 標 Editorial Use Only 的照片也不可商用。授權核對於 2026-12-27，下載前請再看一次原站條款。</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q" aria-hidden="true">Q</span>要標作者嗎？<span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="faq-body">
+              <p>三大家、Burst、Kaboompics（Standard）與 CC0 來源（StockSnap、StockCake、Venust Backgrounds）都不用標作者，標了是禮貌、不是義務。</p>
+              <p>例外是 Openverse／Wikimedia Commons：標 CC BY 或 CC BY-SA 的圖必須標作者並附授權連結，沒標就等於沒遵守授權。</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q" aria-hidden="true">Q</span>免費下載的圖，可以拿去賣嗎？<span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="faq-body">
+              <p><strong>賣原檔明確不行。</strong>Pexels、Pixabay、Unsplash、Burst、Kaboompics 都禁止販售未加工的原檔，也禁止彙整成競爭圖庫或免費散布原檔；把別人的圖下載下來轉賣、打包成圖庫販售，都是踩線。</p>
+              <p>可以賣的是「你的作品」：把圖加工進海報、商品包裝、影片、簡報模板等成品裡販售，原則上在授權範圍內（圖片不能是商品本身的主要價值，模板類產品請再看各站條款）。CC0 圖的限制最少，但 StockCake 禁止大量彙整成競爭服務。</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q" aria-hidden="true">Q</span>免費字體可以嵌入網站、再散布給別人嗎？<span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="faq-body">
+              <p>OFL 字體（粉圓、思源黑／宋、台北黑體、源泉圓體、霞鶩文楷 TC、芫荽等）可以商用、可以嵌入網站與文件、可以再散布，但再散布時須附上版權聲明與授權檔，且<strong>禁止把字型檔單獨販售</strong>。</p>
+              <p>全字庫正宋體／正楷體是政府資料開放授權第 1 版或 OFL 二擇一：選政府授權要標示來源。微軟正黑體、標楷體、蘋方等系統字體則不可散布或當網頁字體。</p>
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary><span class="q" aria-hidden="true">Q</span>這頁為什麼不直接放圖讓我下載？<span class="chev" aria-hidden="true">▾</span></summary>
+            <div class="faq-body">
+              <p>因為這頁是導覽、不是圖庫：三大家等網站的授權不允許我們把原檔再散布，所以我們只介紹、只連到原站，讓你到官方網站自行下載，授權關係最清楚。本頁也不放第三方圖片，站內展示圖為 AI 生成展示圖（待換 Firefly），僅作版面示意。</p>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="free-cta" aria-label="站內整理好的素材包">
+        <span class="badge cat">椏法工作室自家素材</span>
+        <h2>懶得自己找？我們整理好的素材包</h2>
+        <p>免費資源好用，但要自己想英文關鍵字、逐張看授權、再回來排版。如果你想要<b>整理好、台灣在地、不用想英文關鍵字</b>的素材，可以直接逛站內的圖庫主題包（七類共 199 張）與音樂區，授權版本與價格都寫清楚。</p>
+        <ul>
+          <li>已經整理好，開包就能用</li>
+          <li>台灣在地題材與中文說明</li>
+          <li>不用想英文關鍵字、不用逐張查授權</li>
+        </ul>
+        <p>小提醒：台灣特輯／認知圖卡不在圖庫七類之內，認知圖卡價格請先看價格總覽；圖庫主題包與音樂的定案價格也都在同一頁。</p>
+        <div class="hero-cta">
+          <button type="button" class="btn primary" data-nav="gallery">逛圖庫主題包（199 張）</button>
+          <button type="button" class="btn ghost" data-nav="music">逛音樂素材</button>
+          <button type="button" class="btn ghost" data-nav="license" data-scroll-target="lic-prices">看價格總覽</button>
+        </div>
+      </section>
+      <div style="padding-bottom:24px"></div>
+    </div>
+  </div>
+
 </main>
 
 <footer class="site">
@@ -1501,6 +1938,7 @@
         <button type="button" data-nav="home">首頁</button>
         <button type="button" data-nav="music">音樂</button>
         <button type="button" data-nav="gallery">圖庫</button>
+        <button type="button" data-nav="free-resources">免費資源</button>
         <button type="button" data-nav="license">授權條款</button>
         <button type="button" data-nav="faq">常見問題</button>
         <button type="button" data-nav="about">關於</button>
@@ -2257,6 +2695,7 @@ function showView(name){
   $("#view-license").hidden = name !== "license";
   $("#view-about").hidden = name !== "about";
   $("#view-faq").hidden = name !== "faq";
+  $("#view-free-resources").hidden = name !== "free-resources";
   /* 首頁已有大型電子報區塊，頁尾精簡版只在其他頁面出現，避免上下重複 */
   $("#footerNewsletter").hidden = name === "home";
   $$("[data-nav]").forEach(function(b){
@@ -2271,8 +2710,10 @@ function showView(name){
   }
   window.scrollTo(0, 0);
 }
+var DEFAULT_TITLE = document.title;
 function route(){
   var hash = location.hash || "#/";
+  document.title = hash === "#/free-resources" ? "免費商用素材資源｜免費商用圖庫推薦與免費商用字體｜椏法工作室 Yaffa Studio" : DEFAULT_TITLE;
   var detailMatch = hash.match(/^#\/music\/(DEMO-GRP-\d+)$/);
   var galleryDetailMatch = hash.match(/^#\/gallery\/(DEMO-IMG-\d+)$/);
   if (galleryDetailMatch){
@@ -2291,6 +2732,8 @@ function route(){
     showView("license");
   } else if (hash === "#/faq"){
     showView("faq");
+  } else if (hash === "#/free-resources"){
+    showView("free-resources");
   } else if (hash === "#/music"){
     renderList();
     showView("music");
@@ -2334,7 +2777,8 @@ document.addEventListener("click", function(e){
     if (nav === "gallery"){ location.hash = "#/gallery"; if (location.hash === "#/gallery") route(); }
     if (nav === "about"){ location.hash = "#/about"; if (location.hash === "#/about") route(); }
     if (nav === "faq"){ location.hash = "#/faq"; if (location.hash === "#/faq") route(); }
-    if (nav === "license"){ location.hash = "#/license"; if (location.hash === "#/license") route(); }
+    if (nav === "license"){ var st = navBtn.getAttribute("data-scroll-target"); if (st) pendingScrollId = st; location.hash = "#/license"; if (location.hash === "#/license") route(); }
+    if (nav === "free-resources"){ location.hash = "#/free-resources"; if (location.hash === "#/free-resources") route(); }
     return;
   }
   var docBtn = e.target.closest("[data-doc-target]");
